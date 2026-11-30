@@ -41,7 +41,7 @@
   <g class="language" style="animation-delay:0.000s">
     <circle cx="67" cy="179" r="6" fill="#58a6ff"/>
     <text x="84" y="185" class="name">Python</text>
-    <text x="267" y="185" class="percentage" text-anchor="end">61.19%</text>
+    <text x="267" y="185" class="percentage" text-anchor="end">61.20%</text>
     <rect x="282" y="171" width="300" height="15" rx="7.5" fill="#30363d"/>
     <rect x="282" y="171" width="183.6" height="15" rx="7.5" fill="#58a6ff">
       <animate attributeName="width" from="0" to="183.6" dur=".9s" begin="0.00s" fill="freeze"/>
@@ -50,10 +50,10 @@
   <g class="language" style="animation-delay:0.045s">
     <circle cx="67" cy="222" r="6" fill="#f05b3e"/>
     <text x="84" y="228" class="name">HTML</text>
-    <text x="267" y="228" class="percentage" text-anchor="end">19.42%</text>
+    <text x="267" y="228" class="percentage" text-anchor="end">19.36%</text>
     <rect x="282" y="214" width="300" height="15" rx="7.5" fill="#30363d"/>
-    <rect x="282" y="214" width="58.3" height="15" rx="7.5" fill="#f05b3e">
-      <animate attributeName="width" from="0" to="58.3" dur=".9s" begin="0.04s" fill="freeze"/>
+    <rect x="282" y="214" width="58.1" height="15" rx="7.5" fill="#f05b3e">
+      <animate attributeName="width" from="0" to="58.1" dur=".9s" begin="0.04s" fill="freeze"/>
     </rect>
   </g>
   <g class="language" style="animation-delay:0.090s">
@@ -68,25 +68,25 @@
   <g class="language" style="animation-delay:0.135s">
     <circle cx="67" cy="308" r="6" fill="#8bd450"/>
     <text x="84" y="314" class="name">JavaScript</text>
-    <text x="267" y="314" class="percentage" text-anchor="end">3.33%</text>
+    <text x="267" y="314" class="percentage" text-anchor="end">3.31%</text>
     <rect x="282" y="300" width="300" height="15" rx="7.5" fill="#30363d"/>
-    <rect x="282" y="300" width="10.0" height="15" rx="7.5" fill="#8bd450">
-      <animate attributeName="width" from="0" to="10.0" dur=".9s" begin="0.14s" fill="freeze"/>
+    <rect x="282" y="300" width="9.9" height="15" rx="7.5" fill="#8bd450">
+      <animate attributeName="width" from="0" to="9.9" dur=".9s" begin="0.14s" fill="freeze"/>
     </rect>
   </g>
   <g class="language" style="animation-delay:0.180s">
     <circle cx="67" cy="351" r="6" fill="#f1df4f"/>
     <text x="84" y="357" class="name">TeX</text>
-    <text x="267" y="357" class="percentage" text-anchor="end">2.79%</text>
+    <text x="267" y="357" class="percentage" text-anchor="end">2.78%</text>
     <rect x="282" y="343" width="300" height="15" rx="7.5" fill="#30363d"/>
-    <rect x="282" y="343" width="8.4" height="15" rx="7.5" fill="#f1df4f">
-      <animate attributeName="width" from="0" to="8.4" dur=".9s" begin="0.18s" fill="freeze"/>
+    <rect x="282" y="343" width="8.3" height="15" rx="7.5" fill="#f1df4f">
+      <animate attributeName="width" from="0" to="8.3" dur=".9s" begin="0.18s" fill="freeze"/>
     </rect>
   </g>
   <g class="language" style="animation-delay:0.225s">
     <circle cx="67" cy="394" r="6" fill="#3178c6"/>
     <text x="84" y="400" class="name">C</text>
-    <text x="267" y="400" class="percentage" text-anchor="end">2.28%</text>
+    <text x="267" y="400" class="percentage" text-anchor="end">2.26%</text>
     <rect x="282" y="386" width="300" height="15" rx="7.5" fill="#30363d"/>
     <rect x="282" y="386" width="6.8" height="15" rx="7.5" fill="#3178c6">
       <animate attributeName="width" from="0" to="6.8" dur=".9s" begin="0.22s" fill="freeze"/>
@@ -95,16 +95,16 @@
   <g class="language" style="animation-delay:0.270s">
     <circle cx="67" cy="437" r="6" fill="#b084f5"/>
     <text x="84" y="443" class="name">TypeScript</text>
-    <text x="267" y="443" class="percentage" text-anchor="end">1.19%</text>
+    <text x="267" y="443" class="percentage" text-anchor="end">1.28%</text>
     <rect x="282" y="429" width="300" height="15" rx="7.5" fill="#30363d"/>
-    <rect x="282" y="429" width="3.6" height="15" rx="7.5" fill="#b084f5">
-      <animate attributeName="width" from="0" to="3.6" dur=".9s" begin="0.27s" fill="freeze"/>
+    <rect x="282" y="429" width="3.8" height="15" rx="7.5" fill="#b084f5">
+      <animate attributeName="width" from="0" to="3.8" dur=".9s" begin="0.27s" fill="freeze"/>
     </rect>
   </g>
   <g class="language" style="animation-delay:0.315s">
     <circle cx="67" cy="480" r="6" fill="#00b8a9"/>
     <text x="84" y="486" class="name">PLpgSQL</text>
-    <text x="267" y="486" class="percentage" text-anchor="end">0.84%</text>
+    <text x="267" y="486" class="percentage" text-anchor="end">0.83%</text>
     <rect x="282" y="472" width="300" height="15" rx="7.5" fill="#30363d"/>
     <rect x="282" y="472" width="3.0" height="15" rx="7.5" fill="#00b8a9">
       <animate attributeName="width" from="0" to="3.0" dur=".9s" begin="0.32s" fill="freeze"/>
@@ -158,7 +158,7 @@
   <g class="language" style="animation-delay:0.585s">
     <circle cx="625" cy="265" r="6" fill="#ffa657"/>
     <text x="642" y="271" class="name">Go</text>
-    <text x="825" y="271" class="percentage" text-anchor="end">0.32%</text>
+    <text x="825" y="271" class="percentage" text-anchor="end">0.35%</text>
     <rect x="840" y="257" width="300" height="15" rx="7.5" fill="#30363d"/>
     <rect x="840" y="257" width="3.0" height="15" rx="7.5" fill="#ffa657">
       <animate attributeName="width" from="0" to="3.0" dur=".9s" begin="0.58s" fill="freeze"/>
@@ -167,7 +167,7 @@
   <g class="language" style="animation-delay:0.630s">
     <circle cx="625" cy="308" r="6" fill="#a5d6ff"/>
     <text x="642" y="314" class="name">Java</text>
-    <text x="825" y="314" class="percentage" text-anchor="end">0.25%</text>
+    <text x="825" y="314" class="percentage" text-anchor="end">0.27%</text>
     <rect x="840" y="300" width="300" height="15" rx="7.5" fill="#30363d"/>
     <rect x="840" y="300" width="3.0" height="15" rx="7.5" fill="#a5d6ff">
       <animate attributeName="width" from="0" to="3.0" dur=".9s" begin="0.63s" fill="freeze"/>
