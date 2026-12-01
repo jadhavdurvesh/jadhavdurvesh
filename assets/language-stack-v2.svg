@@ -41,7 +41,7 @@
   <g class="language" style="animation-delay:0.000s">
     <circle cx="67" cy="179" r="6" fill="#58a6ff"/>
     <text x="84" y="185" class="name">Python</text>
-    <text x="267" y="185" class="percentage" text-anchor="end">61.20%</text>
+    <text x="267" y="185" class="percentage" text-anchor="end">61.19%</text>
     <rect x="282" y="171" width="300" height="15" rx="7.5" fill="#30363d"/>
     <rect x="282" y="171" width="183.6" height="15" rx="7.5" fill="#58a6ff">
       <animate attributeName="width" from="0" to="183.6" dur=".9s" begin="0.00s" fill="freeze"/>
