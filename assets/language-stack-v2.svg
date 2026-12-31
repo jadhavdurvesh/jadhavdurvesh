@@ -41,7 +41,7 @@
   <g class="language" style="animation-delay:0.000s">
     <circle cx="67" cy="179" r="6" fill="#58a6ff"/>
     <text x="84" y="185" class="name">Python</text>
-    <text x="267" y="185" class="percentage" text-anchor="end">60.17%</text>
+    <text x="267" y="185" class="percentage" text-anchor="end">60.16%</text>
     <rect x="282" y="171" width="300" height="15" rx="7.5" fill="#30363d"/>
     <rect x="282" y="171" width="180.5" height="15" rx="7.5" fill="#58a6ff">
       <animate attributeName="width" from="0" to="180.5" dur=".9s" begin="0.00s" fill="freeze"/>
@@ -113,7 +113,7 @@
   <g class="language" style="animation-delay:0.360s">
     <circle cx="67" cy="523" r="6" fill="#e34c26"/>
     <text x="84" y="529" class="name">C++</text>
-    <text x="267" y="529" class="percentage" text-anchor="end">0.83%</text>
+    <text x="267" y="529" class="percentage" text-anchor="end">0.85%</text>
     <rect x="282" y="515" width="300" height="15" rx="7.5" fill="#30363d"/>
     <rect x="282" y="515" width="3.0" height="15" rx="7.5" fill="#e34c26">
       <animate attributeName="width" from="0" to="3.0" dur=".9s" begin="0.36s" fill="freeze"/>
